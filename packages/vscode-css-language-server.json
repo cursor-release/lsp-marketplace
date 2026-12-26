@@ -1,0 +1,8 @@
+{
+  "id": "vscode-css-language-server",
+  "name": "CSS, SCSS & Less",
+  "languages": { "css": "css", "scss": "scss", "less": "less" },
+  "command": "vscode-css-language-server",
+  "arguments": ["--stdio"],
+  "install": { "npm": ["vscode-langservers-extracted@4.10.0"] }
+}

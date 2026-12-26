@@ -1,0 +1,8 @@
+{
+  "id": "vscode-html-language-server",
+  "name": "HTML",
+  "languages": { "html": "html", "htm": "html" },
+  "command": "vscode-html-language-server",
+  "arguments": ["--stdio"],
+  "install": { "npm": ["vscode-langservers-extracted@4.10.0"] }
+}

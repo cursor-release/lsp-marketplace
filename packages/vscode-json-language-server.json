@@ -1,0 +1,8 @@
+{
+  "id": "vscode-json-language-server",
+  "name": "JSON & JSONC",
+  "languages": { "json": "json", "jsonc": "jsonc" },
+  "command": "vscode-json-language-server",
+  "arguments": ["--stdio"],
+  "install": { "npm": ["vscode-langservers-extracted@4.10.0"] }
+}

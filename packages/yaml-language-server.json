@@ -1,0 +1,9 @@
+{
+  "id": "yaml-language-server",
+  "name": "YAML",
+  "languages": { "yaml": "yaml", "yml": "yaml" },
+  "command": "yaml-language-server",
+  "arguments": ["--stdio"],
+  "install": { "npm": ["yaml-language-server@2.0.0"] },
+  "settings": { "yaml": { "validate": true, "schemaStore": { "enable": false } } }
+}

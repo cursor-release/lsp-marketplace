@@ -1,0 +1,8 @@
+{
+  "id": "docker-langserver",
+  "name": "Dockerfile",
+  "languages": { "dockerfile": "dockerfile", "containerfile": "dockerfile" },
+  "command": "docker-langserver",
+  "arguments": ["--stdio"],
+  "install": { "npm": ["dockerfile-language-server-nodejs@0.15.0"] }
+}

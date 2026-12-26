@@ -1,0 +1,8 @@
+{
+  "id": "bash-language-server",
+  "name": "Bash",
+  "languages": { "sh": "shellscript", "bash": "shellscript" },
+  "command": "bash-language-server",
+  "arguments": ["start"],
+  "install": { "npm": ["bash-language-server@5.8.1"] }
+}

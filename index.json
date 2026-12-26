@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "yaml-language-server",
+      "name": "YAML",
+      "languages": {
+        "yaml": "yaml",
+        "yml": "yaml"
+      },
+      "command": "yaml-language-server",
+      "arguments": [
+        "--stdio"
+      ],
+      "install": {
+        "npm": [
+          "yaml-language-server@2.0.0"
+        ]
+      },
+      "settings": {
+        "yaml": {
+          "validate": true,
+          "schemaStore": {
+            "enable": false
+          }
+        }
+      }
+    },
+    {
+      "id": "vscode-json-language-server",
+      "name": "JSON & JSONC",
+      "languages": {
+        "json": "json",
+        "jsonc": "jsonc"
+      },
+      "command": "vscode-json-language-server",
+      "arguments": [
+        "--stdio"
+      ],
+      "install": {
+        "npm": [
+          "vscode-langservers-extracted@4.10.0"
+        ]
+      }
+    },
+    {
+      "id": "vscode-html-language-server",
+      "name": "HTML",
+      "languages": {
+        "html": "html",
+        "htm": "html"
+      },
+      "command": "vscode-html-language-server",
+      "arguments": [
+        "--stdio"
+      ],
+      "install": {
+        "npm": [
+          "vscode-langservers-extracted@4.10.0"
+        ]
+      }
+    },
+    {
+      "id": "vscode-css-language-server",
+      "name": "CSS, SCSS & Less",
+      "languages": {
+        "css": "css",
+        "scss": "scss",
+        "less": "less"
+      },
+      "command": "vscode-css-language-server",
+      "arguments": [
+        "--stdio"
+      ],
+      "install": {
+        "npm": [
+          "vscode-langservers-extracted@4.10.0"
+        ]
+      }
+    },
+    {
+      "id": "docker-langserver",
+      "name": "Dockerfile",
+      "languages": {
+        "dockerfile": "dockerfile",
+        "containerfile": "dockerfile"
+      },
+      "command": "docker-langserver",
+      "arguments": [
+        "--stdio"
+      ],
+      "install": {
+        "npm": [
+          "dockerfile-language-server-nodejs@0.15.0"
+        ]
+      }
+    },
+    {
+      "id": "bash-language-server",
+      "name": "Bash",
+      "languages": {
+        "sh": "shellscript",
+        "bash": "shellscript"
+      },
+      "command": "bash-language-server",
+      "arguments": [
+        "start"
+      ],
+      "install": {
+        "npm": [
+          "bash-language-server@5.8.1"
+        ]
+      }
+    }
+  ]
+}
